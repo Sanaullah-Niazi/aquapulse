@@ -36,7 +36,7 @@
     "@wokwi/elements": "1.9.2",
     "jsdom": "27.0.1",
     "typescript": "5.9.3",
-    "vite": "7.3.7",
+    "vite": "7.3.8",
     "vite-plugin-pwa": "1.0.3",
     "vitest": "4.1.12"
   },
